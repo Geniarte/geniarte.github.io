@@ -16,7 +16,5 @@ Cómo utilizar este repositorio incrustando el contenido:
 Modelo de la página del repositorio
 https://geniarte.github.io/NOMBRE_DE_LA_SUBCARPETA_EN_EL_REPOSITORIO/
 
-![by-sa140](https://github.com/user-attachments/assets/524d74f3-9017-4682-90d6-8040b3e3e9d3)
-
 
 
