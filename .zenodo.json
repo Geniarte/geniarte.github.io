@@ -1,0 +1,42 @@
+{
+  "upload_type": "lesson",
+  "title": "GenIArte: contenidos interactivos en abierto para la docencia activa en Bellas Artes (URJC)",
+  "creators": [
+    {
+      "name": "Vertedor-Romero, José Antonio",
+      "affiliation": "Universidad Rey Juan Carlos",
+      "orcid": "0000-0003-3418-9959"
+    }
+  ],
+  "description": "<p>Contenidos interactivos en HTML, exportados desde Genially, desarrollados en el proyecto de innovación educativa GenIArte: repositorio de recursos digitales en abierto para la docencia activa (Universidad Rey Juan Carlos, convocatoria de proyectos de innovación educativa 2024-25). Están pensados para incrustarse en entornos virtuales de aprendizaje y en el repositorio institucional, y para usarse con metodologías activas como el aula invertida en el Grado en Bellas Artes. Esta versión incluye dos recursos: «Inteligencia artificial y creación artística» (carpeta ia/) y «Fotomontaje y creación de imagen: entre analógico y digital» (carpeta fotomontaje/). Cada recurso se publica en https://geniarte.github.io/NOMBRE_DE_LA_CARPETA/. La colección del proyecto en el repositorio institucional está en BURJC Digital.</p>",
+  "language": "spa",
+  "keywords": [
+    "innovación educativa",
+    "recursos educativos abiertos",
+    "docencia activa",
+    "aula invertida",
+    "Genially",
+    "inteligencia artificial",
+    "creación artística",
+    "fotomontaje",
+    "bellas artes"
+  ],
+  "license": "cc-by-sa-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://hdl.handle.net/10115/33874",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://geniarte.github.io/",
+      "relation": "isIdenticalTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.14679/4394",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-book"
+    }
+  ]
+}

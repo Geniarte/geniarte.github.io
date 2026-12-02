@@ -1,20 +1,45 @@
+![GenIArte](https://github.com/user-attachments/assets/71c93486-2c54-4eb6-b0b2-d1fe763e4a02)
 
-![LOGO_White](https://github.com/user-attachments/assets/71c93486-2c54-4eb6-b0b2-d1fe763e4a02)
+# GenIArte · Contenidos interactivos en abierto para la docencia activa
 
+Contenidos interactivos (exportados desde Genially) del proyecto de innovación educativa **GenIArte: repositorio de recursos digitales en abierto para la docencia activa**, de la Universidad Rey Juan Carlos (URJC). Están pensados para el Grado en Bellas Artes y para trabajar con metodologías activas como el aula invertida. El proyecto lo han desarrollado José Antonio Vertedor-Romero y Andrea de la Rubia Gómez-Morán; la autoría de cada recurso se indica en la tabla.
 
-Repositorios en abierto para la docencia activa:
+- **Web:** https://geniarte.github.io/
+- **Colección del proyecto en el repositorio institucional (BURJC Digital):** https://hdl.handle.net/10115/33874
+- **Archivo en Zenodo:** DOI pendiente (se asigna con la primera *release*)
 
+## Recursos
 
+| Recurso | Autoría | Dirección pública | Carpeta | Estado |
+|---|---|---|---|---|
+| Inteligencia artificial y creación artística | José Antonio Vertedor-Romero | https://geniarte.github.io/ia/ | `ia/` | Publicado |
+| Fotomontaje y creación de imagen: entre analógico y digital | José Antonio Vertedor-Romero | https://geniarte.github.io/fotomontaje/ | `fotomontaje/` | Publicado |
 
-<p>Inteligencia artificial y creación artística <a href="https://geniarte.github.io/ia/" target="_blank" rel="noopener noreferrer">IA</a>.</p>
+Cada recurso vive en su propia carpeta, con un `index.html` en la raíz. Así la dirección pública es siempre `https://geniarte.github.io/NOMBRE_DE_LA_CARPETA/`.
 
-- https://geniarte.github.io/ia/
--
+## Cómo incrustar un recurso
+En Aula Virtual (Moodle), en BURJC Digital o en cualquier web:
 
-Cómo utilizar este repositorio incrustando el contenido:
--
-Modelo de la página del repositorio
-https://geniarte.github.io/NOMBRE_DE_LA_SUBCARPETA_EN_EL_REPOSITORIO/
+```html
+<iframe src="https://geniarte.github.io/ia/" width="100%" height="600"
+        style="border:0" allowfullscreen loading="lazy"
+        title="Inteligencia artificial y creación artística"></iframe>
+```
 
+## Cómo añadir un recurso nuevo
+1. En Genially: *Compartir › Descargar › HTML*.
+2. Descomprime el zip en una carpeta nueva con un nombre corto, en minúsculas y sin espacios ni tildes (p. ej., `arte-sonoro/`). Genially llama `genially.html` al archivo principal: cámbiale el nombre a `index.html` y deja el resto de archivos y carpetas como están.
+3. Añade una fila a la tabla de **Recursos** de este README y una tarjeta en `index.html`.
+4. *Commit* y *push*. En un par de minutos estará en `https://geniarte.github.io/arte-sonoro/`.
+5. **No cambies el nombre de una carpeta ya publicada**: romperías los enlaces e incrustaciones que ya existen.
 
+## Versiones y DOI
+Los cambios normales (*push*) actualizan la web, pero no Zenodo. Cuando quieras archivar una versión, publica una *release* en GitHub (`v1.0.0`, `v1.1.0`…): Zenodo creará una versión nueva con el mismo DOI general.
 
+## Licencia
+Contenidos con licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es); véase [`LICENSE`](LICENSE). Los archivos del reproductor exportados desde Genially (scripts, fuentes e interfaz) pertenecen a Genially y no están cubiertos por esta licencia.
+
+## Cómo citar
+Vertedor-Romero, J. A. (2026). *GenIArte: contenidos interactivos en abierto para la docencia activa en Bellas Artes (URJC)*. Universidad Rey Juan Carlos. https://geniarte.github.io/
+
+(Cuando exista el DOI de Zenodo, se usará en lugar de la URL.)
