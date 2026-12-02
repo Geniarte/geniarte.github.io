@@ -37,7 +37,7 @@ En Aula Virtual (Moodle), en BURJC Digital o en cualquier web:
 Los cambios normales (*push*) actualizan la web, pero no Zenodo. Cuando quieras archivar una versión, publica una *release* en GitHub (`v1.0.0`, `v1.1.0`…): Zenodo creará una versión nueva con el mismo DOI general.
 
 ## Licencia
-Contenidos con licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es); véase [`LICENSE`](LICENSE). Los archivos del reproductor exportados desde Genially (scripts, fuentes e interfaz) pertenecen a Genially y no están cubiertos por esta licencia.
+Contenidos con licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es); véase [`LICENSE`](LICENSE). Los archivos del reproductor exportados desde Genially (scripts, fuentes e interfaz) pertenecen a Genially y no están cubiertos por esta licencia. Las imágenes, vídeos y obras de terceros que aparecen en las presentaciones conservan los derechos de sus titulares, se usan con fines docentes y tampoco están cubiertos por esta licencia.
 
 ## Cómo citar
 Vertedor-Romero, J. A. (2026). *GenIArte: contenidos interactivos en abierto para la docencia activa en Bellas Artes (URJC)*. Universidad Rey Juan Carlos. https://geniarte.github.io/
