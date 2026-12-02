@@ -33,7 +33,7 @@ En Aula Virtual (Moodle), en BURJC Digital o en cualquier web:
 ## Cómo añadir un recurso nuevo
 1. En Genially: *Compartir › Descargar › HTML*.
 2. Descomprime el zip en una carpeta nueva con un nombre corto, en minúsculas y sin espacios ni tildes (p. ej., `arte-sonoro/`). Genially llama `genially.html` al archivo principal: cámbiale el nombre a `index.html` y deja el resto de archivos y carpetas como están.
-3. Sustituye el vídeo de carga (`videos/loader-default-rebranding.mp4`) y `favicon.ico` por los de GenIArte: cópialos de otra presentación del repositorio, con el mismo nombre de archivo.
+3. Sustituye el vídeo de carga (`videos/loader-default-rebranding.mp4`) y `favicon.ico` por los de GenIArte: cópialos de otra presentación del repositorio, con el mismo nombre de archivo. Copia también en `index.html`, justo después de `<body>`, el bloque `GENIARTE-LOADER` de otra presentación y ajusta en él la ruta del vídeo si es distinta.
 4. Añade una fila a la tabla de **Recursos** de este README y una tarjeta en `index.html`.
 5. *Commit* y *push*. En un par de minutos estará en `https://geniarte.github.io/arte-sonoro/`.
 6. **No cambies el nombre de una carpeta ya publicada**: romperías los enlaces e incrustaciones que ya existen.
