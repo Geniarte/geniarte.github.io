@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="0.09722222in" height="0.5555556in" class="slides-canvas" viewBox="0 0 7 40">
+  <defs>
+    <marker id="ah1" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="7" viewBox="-6 -3.5 12 7" orient="auto">
+      <path d="M2.7 0L-0.3 1.5-0.3-1.5 2.7 0z" fill="#FFC000" />
+    </marker>
+  </defs>
+  <g text-rendering="geometricPrecision" transform="scale(1, 1)">
+    <g transform="matrix(1, 0, 0, 1, -104, -237)">
+      <path stroke-dasharray="2, 1.5" marker-end="url(#ah1)" stroke-width="0.5" stroke="#FFC000" fill="none" d="M105.75 236.8L106.68 272.97 106.68 273.22" />
+    </g>
+  </g>
+</svg>
