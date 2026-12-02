@@ -2,11 +2,11 @@
 
 # GenIArte · Contenidos interactivos en abierto para la docencia activa
 
-Contenidos interactivos (exportados desde Genially) del proyecto de innovación educativa **GenIArte: repositorio de recursos digitales en abierto para la docencia activa**, de la Universidad Rey Juan Carlos (URJC). Están pensados para el Grado en Bellas Artes y para trabajar con metodologías activas como el aula invertida. El proyecto lo han desarrollado José Antonio Vertedor-Romero y Andrea de la Rubia Gómez-Morán; la autoría de cada recurso se indica en la tabla.
+Contenidos interactivos (exportados desde Genially) del proyecto de innovación educativa **GenIArte: repositorio de recursos digitales en abierto para la docencia activa**, de la Universidad Rey Juan Carlos (URJC). Están pensados para el Grado en Bellas Artes y para trabajar con metodologías activas como el aula invertida. El proyecto lo han desarrollado José Antonio Vertedor-Romero y Andrea de la Rubia Gómez-Moran; la autoría de cada recurso se indica en la tabla.
 
 - **Web:** https://geniarte.github.io/
 - **Colección del proyecto en el repositorio institucional (BURJC Digital):** https://hdl.handle.net/10115/33874
-- **Archivo en Zenodo:** DOI pendiente (se asigna con la primera *release*)
+- **Archivo en Zenodo:** [https://doi.org/10.5281/zenodo.24750522](https://doi.org/10.5281/zenodo.24750522) (DOI general: lleva siempre a la última versión)
 
 ## Recursos
 
@@ -40,6 +40,4 @@ Los cambios normales (*push*) actualizan la web, pero no Zenodo. Cuando quieras 
 Contenidos con licencia [Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.es); véase [`LICENSE`](LICENSE). Los archivos del reproductor exportados desde Genially (scripts, fuentes e interfaz) pertenecen a Genially y no están cubiertos por esta licencia. Las imágenes, vídeos y obras de terceros que aparecen en las presentaciones conservan los derechos de sus titulares, se usan con fines docentes y tampoco están cubiertos por esta licencia.
 
 ## Cómo citar
-Vertedor-Romero, J. A. (2026). *GenIArte: contenidos interactivos en abierto para la docencia activa en Bellas Artes (URJC)*. Universidad Rey Juan Carlos. https://geniarte.github.io/
-
-(Cuando exista el DOI de Zenodo, se usará en lugar de la URL.)
+Vertedor-Romero, J. A., y de la Rubia Gómez-Moran, A. (2026). *GenIArte: contenidos interactivos en abierto para la docencia activa en Bellas Artes (URJC)*. Zenodo. https://doi.org/10.5281/zenodo.24750522
