@@ -24,6 +24,21 @@ El catálogo, con la descripción de cada recurso, está en **[geniarte.github.i
 
 </details>
 
+<details>
+<summary><b>Andrea de la Rubia Gómez-Moran</b></summary>
+
+- [Técnicas secas: el grafito](https://geniarte.github.io/grafito/)
+- [Técnicas secas: la sanguina](https://geniarte.github.io/sanguina/)
+- [Técnicas húmedas: la acuarela](https://geniarte.github.io/acuarela/)
+- [Técnicas húmedas: el acrílico](https://geniarte.github.io/acrilico/)
+- [El retrato](https://geniarte.github.io/retrato/)
+- [El dibujo de figura humana](https://geniarte.github.io/figura_humana/)
+- [El dibujo de perspectiva](https://geniarte.github.io/perspectiva/)
+- [La teoría de la Gestalt](https://geniarte.github.io/gestalt/)
+- [Teoría del color](https://geniarte.github.io/teoria_color/) (con José Antonio Vertedor-Romero)
+
+</details>
+
 ## Cómo incrustar un recurso
 En Aula Virtual (Moodle), en BURJC Digital o en cualquier web. Cambia la dirección y el título por los del recurso que quieras mostrar:
 
